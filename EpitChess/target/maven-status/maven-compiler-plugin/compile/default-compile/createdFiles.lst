@@ -1,0 +1,17 @@
+com\epitech\chess\Piece$PieceType.class
+com\epitech\chess\ChessGame.class
+com\epitech\chess\MoveHistory$Move.class
+com\epitech\chess\KnightMoveStrategy.class
+com\epitech\chess\QueenMoveStrategy.class
+com\epitech\chess\MoveHistory.class
+com\epitech\chess\Piece$PieceColor.class
+com\epitech\chess\Board$1.class
+com\epitech\chess\ChessGame$1.class
+com\epitech\chess\Piece.class
+com\epitech\chess\PawnMoveStrategy.class
+com\epitech\chess\Board.class
+com\epitech\chess\BishopMoveStrategy.class
+com\epitech\chess\KingMoveStrategy.class
+com\epitech\chess\MoveStrategy.class
+com\epitech\chess\RookMoveStrategy.class
+com\epitech\chess\MoveHistory$1.class

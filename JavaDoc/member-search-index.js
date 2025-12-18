@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"com.epitech.chess","c":"ChessGame","l":"ChessGame()","u":"%3Cinit%3E()","k":"3"},{"p":"com.epitech.chess","c":"ChessGame","l":"main(String[])","u":"main(java.lang.String[])","k":"6"},{"p":"com.epitech.chess","c":"ChessGame","l":"start(Stage)","u":"start(javafx.stage.Stage)"}];updateSearchResults();
